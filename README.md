@@ -1,0 +1,3 @@
+Welcome to the Python-100-days-challenge wiki!
+這是我用來練習Python的100天挑戰
+主要使用Udemy的100 Days of Code: The Complete Python Pro Bootcamp 課程做教材
